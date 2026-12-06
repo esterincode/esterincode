@@ -1,41 +1,34 @@
-# Olá! Eu meu chamo Ester Meireles 👋
+# Olá! Eu me chamo Ester Meireles 👋
 
-Atualmente atuo como estagiária de testes na Dataprev e estou aprofundando meus estudos em Qualidade de Software, automação, React, TypeScript e análise de dados, desenvolvendo projetos práticos para consolidar conhecimentos em validação de sistemas e desenvolvimento web. Tenho como objetivo evoluir na área de tecnologia entregando soluções confiáveis, escaláveis, intuitivas e bem documentadas.
-
----
-
-### 🚀 Tecnologias, Ferramentas e Competências
-
-* **Desenvolvimento Web:** HTML5, CSS3, JavaScript e TypeScript (criação de interfaces estruturadas e interativas).
-* **Análise de Dados & Produtividade:** Excel / Planilhas e Google Workspace (organização de dados, relatórios e dashboards).
-* **Versionamento & Ambiente de Desenvolvimento:** Git, GitHub e VS Code (controle de versão e fluxo de código).
+Estagiária de **Qualidade de Software (QA) na Dataprev** e graduanda em **Análise e Desenvolvimento de Sistemas** (UNIGRANDE). Foco minha atuação na validação de sistemas, escrita de casos de teste e desenvolvimento web, buscando sempre entregar aplicações confiáveis e bem documentadas.
 
 ---
 
-💼 Experiência Profissional
+### 🚀 Tecnologias e Ferramentas
 
-* **Estagiária de Testes / QA — Dataprev** *(Atual)*
-  * Atuação focada na qualidade de software e validação de sistemas.
-* **Auxiliar de TI (Jovem Aprendiz) — Grupo Acuidar** *(2025 - 2026)*
-  * Gestão de acessos, e-mails e sistemas corporativos, além de suporte técnico e integração de colaboradores.
-  * Criação de planilhas e dashboards para análise de dados.
-  * Participação em projetos e desenvolvimento de soluções utilizando Inteligência Artificial.
+- **Qualidade de Software (QA):** Testes Manuais, Casos de Teste (Histórias de Usuário), Documentação de Sistemas e estudos em Automação.
+- **Desenvolvimento & UI:** HTML5, CSS3, JavaScript, TypeScript, React e Figma.
+- **Ferramentas & Dados:** Git, GitHub, VS Code, Notepad++, Excel/Planilhas e Google Workspace.
 
 ---
 
-📚 Formação e Certificações
+### 💼 Experiência Profissional
 
-* **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNIGRANDE *(Conclusão prevista: 2027)*
-* **Certificado Profissional: Agentes de IA e Automação Low-code** *(2026)*
-* **Certificado Profissional: Introdução à Ciência de Dados: Conceitos e Ferramentas** *(2026)*
-* **Certificado Profissional: Análise de Dados** *(2026)*
-  * *Competências:* Interpretação de dados, criação de visualizações, relatórios, dashboards e geração de insights.
-* **Certificado Profissional: Suporte de TI** *(2026)*
-  * *Competências:* Redes de computadores, sistemas operacionais, administração de sistemas e segurança da informação.
+- **Estagiária de Testes / QA — Dataprev** *(Atual)*
+  - Especificação de casos de teste a partir de histórias de usuário, execução de testes manuais e documentação técnica de sistemas.
+- **Auxiliar de TI (Jovem Aprendiz) — Grupo Acuidar** *(2025 - 2026)*
+  - Suporte técnico, gestão de sistemas corporativos, criação de dashboards e apoio em projetos de IA.
 
 ---
 
-📫 Onde me encontrar
+### 📚 Formação e Certificações
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNIGRANDE *(Conclusão: 2027)*
+- **Certificações Google / Coursera:** Análise de Dados e Suporte de TI *(2026)*
+- **Cursos Complementares:** Agentes de IA e Automação Low-code • Ciência de Dados *(2026)*
+
+---
+
+### 📫 Contato
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Estermeireles2003@gmail.com)
-
