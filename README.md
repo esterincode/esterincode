@@ -1,18 +1,14 @@
 Olá! Eu meu chamo Ester Meireles 👋
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** (UNIGRANDE)  
-🧪 Estagiária de **Testes / QA na Dataprev** | Ex-Auxiliar de TI no **Grupo Acuidar**  
-💻 Focada em **Desenvolvimento Web, Análise de Dados, Automação, IA e Suporte de TI**  
+Atualmente atuo como estagiária de testes na Dataprev e estou aprofundando meus estudos em Qualidade de Software, automação, React, TypeScript e análise de dados, desenvolvendo projetos práticos para consolidar conhecimentos em validação de sistemas e desenvolvimento web. Tenho como objetivo evoluir na área de tecnologia entregando soluções confiáveis, escaláveis, intuitivas e bem documentadas.
 
 ---
 
-🚀 Tecnologias, Ferramentas e Competências
+### 🚀 Tecnologias, Ferramentas e Competências
 
-**Desenvolvimento WEB:**
-[HTML5] / [CSS3] / [JavaScript] / [TypeScript]
-
-**Dados, Produtividade & Ferramentas:**
-[Excel / Planilhas] / [Google Workspace] / [Git] / [GitHub] / [VS Code]
+* **Desenvolvimento Web:** HTML5, CSS3, JavaScript e TypeScript (criação de interfaces estruturadas e interativas).
+* **Análise de Dados & Produtividade:** Excel / Planilhas e Google Workspace (organização de dados, relatórios e dashboards).
+* **Versionamento & Ambiente de Desenvolvimento:** Git, GitHub e VS Code (controle de versão e fluxo de código).
 
 ---
 
