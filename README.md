@@ -1,4 +1,4 @@
-Olá! Eu meu chamo Ester Meireles 👋
+# Olá! Eu meu chamo Ester Meireles 👋
 
 Atualmente atuo como estagiária de testes na Dataprev e estou aprofundando meus estudos em Qualidade de Software, automação, React, TypeScript e análise de dados, desenvolvendo projetos práticos para consolidar conhecimentos em validação de sistemas e desenvolvimento web. Tenho como objetivo evoluir na área de tecnologia entregando soluções confiáveis, escaláveis, intuitivas e bem documentadas.
 
