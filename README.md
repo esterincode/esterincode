@@ -30,18 +30,16 @@ Olá! Eu meu chamo Ester Meireles 👋
 📚 Formação e Certificações
 
 * **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNIGRANDE *(Conclusão prevista: 2027)*
-* **Agentes de IA e Automação Low-code**
-* **Introdução à Ciência de Dados: Conceitos e Ferramentas**
-* **Certificado Profissional: Análise de Dados** — Google / Coursera *(2026)*
+* **Certificado Profissional: Agentes de IA e Automação Low-code** *(2026)*
+* **Certificado Profissional: Introdução à Ciência de Dados: Conceitos e Ferramentas** *(2026)*
+* **Certificado Profissional: Análise de Dados** *(2026)*
   * *Competências:* Interpretação de dados, criação de visualizações, relatórios, dashboards e geração de insights.
-* **Certificado Profissional: Suporte de TI** — Google / Coursera *(2026)*
+* **Certificado Profissional: Suporte de TI** *(2026)*
   * *Competências:* Redes de computadores, sistemas operacionais, administração de sistemas e segurança da informação.
 
 ---
 
 📫 Onde me encontrar
 
-* **Gmail:** Estermeireles2003@gmail.com
-
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Estermeireles2003@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO-AQUI)
+
