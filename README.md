@@ -1,34 +1,26 @@
-# Olá! Eu me chamo Ester Meireles 👋
+# Olá! Sou Ester Meireles 👋
 
-Estagiária de **Qualidade de Software (QA) na Dataprev** e graduanda em **Análise e Desenvolvimento de Sistemas** (UNIGRANDE). Foco minha atuação na validação de sistemas, escrita de casos de teste e desenvolvimento web, buscando sempre entregar aplicações confiáveis e bem documentadas.
+Estagiária de Qualidade de Software (QA) na Dataprev e estudante de Análise e Desenvolvimento de Sistemas na UNIGRANDE.
 
----
+Tenho experiência com testes manuais, criação de casos de teste, documentação de sistemas e suporte de TI. Também estudo desenvolvimento web e busco ampliar meus conhecimentos em tecnologia.
 
-### 🚀 Tecnologias e Ferramentas
+🛠️ Tecnologias e Ferramentas
 
-- **Qualidade de Software (QA):** Testes Manuais, Casos de Teste (Histórias de Usuário), Documentação de Sistemas e estudos em Automação.
-- **Desenvolvimento & UI:** HTML5, CSS3, JavaScript, TypeScript, React e Figma.
-- **Ferramentas & Dados:** Git, GitHub, VS Code, Notepad++, Excel/Planilhas e Google Workspace.
+- QA: Testes manuais, casos de teste e documentação.
+- Desenvolvimento: HTML, CSS, JavaScript, TypeScript e React.
+- Ferramentas: Git, GitHub, VS Code, Figma e Excel.
 
----
+💼 Experiência
 
-### 💼 Experiência Profissional
+- Dataprev: Estagiária de QA — testes manuais, casos de teste e documentação.
+- Grupo Acuidar: Jovem Aprendiz em TI (2025–2026) — suporte técnico, sistemas e dashboards.
 
-- **Estagiária de Testes / QA — Dataprev** *(Atual)*
-  - Especificação de casos de teste a partir de histórias de usuário, execução de testes manuais e documentação técnica de sistemas.
-- **Auxiliar de TI (Jovem Aprendiz) — Grupo Acuidar** *(2025 - 2026)*
-  - Suporte técnico, gestão de sistemas corporativos, criação de dashboards e apoio em projetos de IA.
+🎓 Formação
 
----
+- Análise e Desenvolvimento de Sistemas — UNIGRANDE (previsão: 2027).
+- Certificações Google em Análise de Dados e Suporte de TI.
+- Cursos de IA, automação e Ciência de Dados.
 
-### 📚 Formação e Certificações
+📫 Contato
 
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** — UNIGRANDE *(Conclusão: 2027)*
-- **Certificações Google / Coursera:** Análise de Dados e Suporte de TI *(2026)*
-- **Cursos Complementares:** Agentes de IA e Automação Low-code • Ciência de Dados *(2026)*
-
----
-
-### 📫 Contato
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Estermeireles2003@gmail.com)
+"Estermeireles2003@gmail.com" (mailto:Estermeireles2003@gmail.com)
